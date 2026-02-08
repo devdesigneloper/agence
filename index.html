@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agence Nari Immobilière - Luxury Real Estate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold-beige: #d4b08c;
+            --deep-black: #121212;
+            --soft-beige: #f5f5f0;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--deep-black);
+            color: var(--soft-beige);
+        }
+        .font-luxury {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-beige { background-color: var(--gold-beige); }
+        .text-beige { color: var(--gold-beige); }
+        .border-beige { border-color: var(--gold-beige); }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #1a1a1a; }
+        ::-webkit-scrollbar-thumb { background: var(--gold-beige); border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/90 border-b border-beige/20 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-beige font-luxury text-2xl font-bold tracking-widest">NARI <span class="text-white">IMMOBILIÈRE</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8 space-x-reverse">
+                        <a href="#home" class="hover:text-beige px-3 py-2 transition">الرئيسية</a>
+                        <a href="#apartments" class="hover:text-beige px-3 py-2 transition">العقارات</a>
+                        <a href="#booking" class="hover:text-beige px-3 py-2 transition">حجز موعد</a>
+                        <button onclick="toggleLanguage()" class="border border-beige px-4 py-1 rounded-full text-sm hover:bg-beige hover:text-black transition">FR / AR</button>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-beige p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Luxury Home" class="w-full h-full object-cover opacity-40">
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-luxury mb-6 leading-tight">أناقة السكن في <br><span class="text-beige">قلب العاصمة</span></h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-2xl mx-auto text-gray-300">نقدم لكم أرقى الشقق والعقارات في بئر خادم، حيدرة، المرادية والشراقة.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#apartments" class="bg-beige text-black px-10 py-4 rounded-sm font-bold hover:bg-white transition uppercase tracking-widest">تصفح المعرض</a>
+                <a href="#booking" class="border border-white text-white px-10 py-4 rounded-sm font-bold hover:bg-white hover:text-black transition uppercase tracking-widest">احجز موعدك</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter/Locations -->
+    <section class="py-10 bg-zinc-900 border-y border-beige/10">
+        <div class="max-w-7xl mx-auto px-4 flex flex-wrap justify-center gap-8 text-sm uppercase tracking-widest font-bold">
+            <span class="text-beige cursor-pointer border-b border-beige">الكل</span>
+            <span class="hover:text-beige cursor-pointer transition">بئر خادم</span>
+            <span class="hover:text-beige cursor-pointer transition">حيدرة</span>
+            <span class="hover:text-beige cursor-pointer transition">المرادية</span>
+            <span class="hover:text-beige cursor-pointer transition">الشراقة</span>
+        </div>
+    </section>
+
+    <!-- Apartments Gallery -->
+    <section id="apartments" class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-luxury mb-4">العقارات المتوفرة</h2>
+                <div class="w-24 h-1 bg-beige mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Card 1 -->
+                <div class="card-hover bg-zinc-900 overflow-hidden rounded-lg group">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Hydra Apartment" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 left-4 bg-beige text-black px-3 py-1 text-xs font-bold uppercase">حيدرة - Hydra</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">شقة فاخرة F4 مطلة</h3>
+                        <p class="text-gray-400 text-sm mb-4">مساحة واسعة مع تصميم عصري وتجهيزات عالمية في قلب حي حيدرة الراقي.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-white/10">
+                            <span class="text-beige font-bold">45,000,000 DZD</span>
+                            <button onclick="selectProperty('شقة حيدرة الفاخرة')" class="text-sm underline hover:text-beige transition">اختيار للحجز</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-hover bg-zinc-900 overflow-hidden rounded-lg group">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Cheraga Apartment" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 left-4 bg-beige text-black px-3 py-1 text-xs font-bold uppercase">الشراقة - Cheraga</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">إقامة عصرية هادئة</h3>
+                        <p class="text-gray-400 text-sm mb-4">شقة قريبة من المراكز التجارية مع حراسة ومرآب خاص، مثالية للعائلات.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-white/10">
+                            <span class="text-beige font-bold">32,000,000 DZD</span>
+                            <button onclick="selectProperty('إقامة الشراقة')" class="text-sm underline hover:text-beige transition">اختيار للحجز</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-hover bg-zinc-900 overflow-hidden rounded-lg group">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Birkhadem Apartment" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 left-4 bg-beige text-black px-3 py-1 text-xs font-bold uppercase">بئر خادم - Birkhadem</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">دوبلكس في حي سكني</h3>
+                        <p class="text-gray-400 text-sm mb-4">مساحة طابقين مع شرفات واسعة تطل على المساحات الخضراء في بئر خادم.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-white/10">
+                            <span class="text-beige font-bold">38,500,000 DZD</span>
+                            <button onclick="selectProperty('دوبلكس بئر خادم')" class="text-sm underline hover:text-beige transition">اختيار للحجز</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-24 bg-zinc-900">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-black p-8 md:p-12 rounded-lg border border-beige/30 shadow-2xl">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-luxury text-beige mb-2">احجز موعد للمقابلة</h2>
+                    <p class="text-gray-400">اختر العقار والوقت المناسب لك، وسيتواصل معك وكلاؤنا</p>
+                </div>
+
+                <form id="bookingForm" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm mb-2 text-beige">الاسم الكامل</label>
+                            <input type="text" class="w-full bg-zinc-800 border border-zinc-700 p-3 rounded focus:border-beige outline-none transition" placeholder="مثال: محمد علي">
+                        </div>
+                        <div>
+                            <label class="block text-sm mb-2 text-beige">رقم الهاتف</label>
+                            <input type="tel" class="w-full bg-zinc-800 border border-zinc-700 p-3 rounded focus:border-beige outline-none transition" placeholder="05XX XX XX XX">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm mb-2 text-beige">العقار المختار</label>
+                        <select id="propertySelect" class="w-full bg-zinc-800 border border-zinc-700 p-3 rounded focus:border-beige outline-none transition">
+                            <option value="">-- اختر من القائمة --</option>
+                            <option value="شقة ">شقة</option>
+                            <option value="إقامة ">إقامة </option>
+                            <option value="دوبلكس">دوبلكس </option>
+                            <option value="فيلا ">فيلا </option>
+                            <option value="مكتب ">مكتب </option>
+                        </select>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm mb-2 text-beige">تاريخ الموعد</label>
+                            <input type="date" class="w-full bg-zinc-800 border border-zinc-700 p-3 rounded focus:border-beige outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm mb-2 text-beige">توقيت الموعد</label>
+                            <input type="time" class="w-full bg-zinc-800 border border-zinc-700 p-3 rounded focus:border-beige outline-none transition">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-beige text-black py-4 rounded font-bold uppercase tracking-widest hover:bg-white transition">تأكيد طلب الموعد</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-black border-t border-beige/10">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-right">
+            <div>
+                <h4 class="text-beige font-luxury text-xl mb-6 font-bold">Agence Nari Immobilière</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">خبرتنا في السوق العقاري الجزائري تضمن لكم الحصول على أفضل الصفقات في أرقى الأحياء.</p>
+            </div>
+            <div>
+                <h4 class="text-beige font-luxury text-xl mb-6 font-bold">تواصل معنا</h4>
+                <p class="text-gray-400 text-sm mb-2">الهاتف: +213 (0) 23 XX XX XX</p>
+                <p class="text-gray-400 text-sm mb-2">العنوان: شارع حيدرة، الجزائر العاصمة</p>
+                <p class="text-gray-400 text-sm">البريد: contact@nari-immo.dz</p>
+            </div>
+            <div>
+                <h4 class="text-beige font-luxury text-xl mb-6 font-bold">روابط سريعة</h4>
+                <div class="flex flex-col space-y-2 text-sm">
+                    <a href="#" class="hover:text-beige transition">سياسة الخصوصية</a>
+                    <a href="#" class="hover:text-beige transition">الأسئلة الشائعة</a>
+                    <a href="#" class="hover:text-beige transition">وظائف</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 text-center text-xs text-gray-600">
+            &copy; 2026 Agence Nari Immobilière. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+    <script>
+        // Smooth select from gallery
+        function selectProperty(name) {
+            const select = document.getElementById('propertySelect');
+            select.value = name;
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+            
+            // Visual feedback
+            const formContainer = document.querySelector('#booking .bg-black');
+            formContainer.classList.add('border-white');
+            setTimeout(() => formContainer.classList.remove('border-white'), 1000);
+        }
+
+        // Fake language toggle (Logic framework)
+        let currentLang = 'ar';
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'fr' : 'ar';
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            document.documentElement.lang = currentLang;
+            
+            if(currentLang === 'fr') {
+                document.body.style.fontFamily = "'Playfair Display', serif";
+                // In a real app, you'd swap content here
+                console.log("Interface switched to French");
+            } else {
+                document.body.style.fontFamily = "'Cairo', sans-serif";
+            }
+        }
+
+        // Form Submission
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const message = document.createElement('div');
+            message.className = 'fixed top-10 left-1/2 -translate-x-1/2 bg-beige text-black px-8 py-4 rounded shadow-2xl z-[100] font-bold';
+            message.innerText = currentLang === 'ar' ? 'تم استلام طلبك! سنتصل بك قريباً.' : 'Demande reçue ! Nous vous contacterons bientôt.';
+            document.body.appendChild(message);
+            setTimeout(() => message.remove(), 3000);
+            this.reset();
+        });
+    </script>
+</body>
+</html>
